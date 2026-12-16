@@ -1,5 +1,6 @@
 # Agenda - Quirófano
 
+-   [v0.12.6: 2026-12-16T18:31:54.544Z](./releases/agenda-quirofano/v0.12.6.md)
 -   [v0.12.5: 2026-12-03T14:04:15.704Z](./releases/agenda-quirofano/v0.12.5.md)
 -   [v0.12.4: 2026-11-27T11:32:21.597Z](./releases/agenda-quirofano/v0.12.4.md)
 -   [v0.12.3: 2026-11-18T18:30:00.694Z](./releases/agenda-quirofano/v0.12.3.md)
