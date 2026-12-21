@@ -66,6 +66,7 @@
 
 ## API
 
+-   [v1.11.8: 2026-12-21T15:39:11.247Z](./releases/gaci-node-api/v1.11.8.md)
 -   [v1.11.7: 2026-12-17T20:46:58.522Z](./releases/gaci-node-api/v1.11.7.md)
 -   [v1.11.6: 2026-12-16T18:33:23.600Z](./releases/gaci-node-api/v1.11.6.md)
 -   [v1.11.5: 2026-12-03T14:04:52.470Z](./releases/gaci-node-api/v1.11.5.md)
